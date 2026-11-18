@@ -1,6 +1,6 @@
 # Immigration to Canada, 2000–2013: Dashboard Analysis by Junior Owusu Ansah
 
-#Overview
+# Overview
 The Power BI dashboard monitors immigration to Canada from various countries around the world from 2000 to 2013. 
 During these 14 years, Canada has accepted 6.92 million immigrants totaling approximately 494,400 per year. 
 By year, by continent of origin, and by country, the data is segmented, and there are interactive filters 
